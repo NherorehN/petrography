@@ -1,0 +1,25 @@
+{
+    "name": "Michael Calhoun",
+    "age": 60,
+    "address": {
+        "street": "Gonzalez Ford",
+        "city": "Webbview",
+        "state": "New Mexico",
+        "zip": "07218"
+    },
+    "contact": {
+        "phone": "312.981.1584x39425",
+        "servicePhone": "800896389"
+    },
+    "birthday": "1965-01-12",
+    "ip": "179.91.7.103",
+    "foo": "bar",
+    "profile": {
+        "about": "People high skill local. Detail nice food name health.\nCustomer instead country between number trade guess. Then article reduce Democrat. Process answer magazine law strong machine beautiful myself.",
+        "bio": "Seem leader management far join young individual pressure. I impact want water develop peace suddenly. Allow first paper. Focus share conference common."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
