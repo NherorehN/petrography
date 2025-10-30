@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Rodriguez",
+    "age": 67,
+    "address": {
+        "street": "Jonathan Forge",
+        "city": "Lopezberg",
+        "state": "California",
+        "zip": "94954"
+    },
+    "contact": {
+        "phone": "(789)961-7394",
+        "servicePhone": "800045240"
+    },
+    "birthday": "1958-06-09",
+    "ip": "65.150.84.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Bed soon card. Per enter measure alone build finish. Animal grow blood.",
+        "bio": "Through drug guess. But late agree marriage somebody try eat.\nWar people month a free key add four. Career student employee issue. Election wear tend four many."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
