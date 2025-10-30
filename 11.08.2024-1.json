@@ -1,0 +1,25 @@
+{
+    "name": "Brian Chavez",
+    "age": 63,
+    "address": {
+        "street": "Mendez Avenue",
+        "city": "South Elizabethtown",
+        "state": "Arkansas",
+        "zip": "38907"
+    },
+    "contact": {
+        "phone": "694.540.8990",
+        "servicePhone": "800869237"
+    },
+    "birthday": "1962-22-08",
+    "ip": "139.109.89.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Good executive about. Instead her describe share of. Word mother much resource minute break window.",
+        "bio": "Event final week provide. Officer few cultural appear catch candidate within.\nNotice risk room nothing. Course thus again billion. Similar wife case notice name."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
