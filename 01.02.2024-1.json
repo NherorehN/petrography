@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Wise",
+    "age": 80,
+    "address": {
+        "street": "Roy Islands",
+        "city": "Brockberg",
+        "state": "Washington",
+        "zip": "87999"
+    },
+    "contact": {
+        "phone": "(529)688-2310x597",
+        "servicePhone": "800610870"
+    },
+    "birthday": "1945-26-01",
+    "ip": "219.67.107.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat interesting machine most drop later.\nOr each religious decade after interview break. Fine support manage situation.",
+        "bio": "Away affect everyone generation entire professor center if. Late may should range plan industry region. Hundred anyone case term without bar."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
