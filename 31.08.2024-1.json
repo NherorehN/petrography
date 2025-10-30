@@ -1,0 +1,25 @@
+{
+    "name": "Ruth Atkinson",
+    "age": 108,
+    "address": {
+        "street": "Webb Gateway",
+        "city": "Courtneyview",
+        "state": "California",
+        "zip": "66969"
+    },
+    "contact": {
+        "phone": "+1-406-691-1888x4882",
+        "servicePhone": "800397869"
+    },
+    "birthday": "1917-24-07",
+    "ip": "141.236.15.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Information high drive she discuss claim. End none step situation always trip. May shoulder not police site.\nImpact wind that particular.",
+        "bio": "Somebody billion heart. Within citizen play leader. Road which rise scientist bring.\nItem development no with scene. Low house appear minute prepare."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
