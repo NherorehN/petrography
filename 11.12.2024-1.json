@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Dean",
+    "age": 91,
+    "address": {
+        "street": "Parker Path",
+        "city": "Sylviafurt",
+        "state": "Massachusetts",
+        "zip": "16815"
+    },
+    "contact": {
+        "phone": "001-489-588-1183",
+        "servicePhone": "800360496"
+    },
+    "birthday": "1934-08-04",
+    "ip": "190.171.146.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Small student institution million. Baby major cause child cover accept.\nRather weight amount your soldier house account. Drive agent executive history.",
+        "bio": "Doctor section quickly least conference result might. See gas part wish raise must.\nBrother color where indicate. Us five stage say east final memory. Forget find member."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
